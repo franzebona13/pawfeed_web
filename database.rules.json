@@ -1,0 +1,11 @@
+{
+  "rules": {
+    "pawfeed": {
+      ".read":  "auth != null && (auth.uid === 'PASTE_YOUR_UID' || auth.uid === 'PASTE_DEVICE_UID')",
+      ".write": "auth != null && (auth.uid === 'PASTE_YOUR_UID' || auth.uid === 'PASTE_DEVICE_UID')",
+      "log": {
+        ".indexOn": ["t"]
+      }
+    }
+  }
+}
